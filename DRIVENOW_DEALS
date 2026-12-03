@@ -1,54 +1,87 @@
+td>Free child seat</td></tr>
+<tr><td>14+ Days Renting</td><td>15% off</td></tr>
+</table>
+
+<img src="deal2.png" alt="ERROR">
+</div>
+
+</main>
+</body>
+</html>
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <title> Drive Now (DEALS) </title>
 <style>
+
+/* style for the table menu */
 .TAB{
 margin:16px auto;
 border-spacing: 15px;
-border: 2px solid;
+border: 2px solid #D9A441;
 width: 30px;
 height: 48px;
 background: transparent;
 }
+
+/* style for the hyperlink */
 a{
-color: black;
+color: white;
 text-decoration: none;
 }
+
+/* style for headings (1 and 2) */
 h1,h2{
 text-align: center;
-padding:5px;
+padding:15px;
 margin: 20px auto;
 }
+
+/* style for heading 2 */
 h2{
-border: 2px solid;
-background:#F4F6F8;
-color:#333333;
+width:75%;
+border: 2px solid #D9A441;
+background: #14283F;
+color: white;
 }
+
+/* style for heading 1 */
 h1{
-color:#14243A;
+color: #D9A441;
 font-size:36px;
 }
+
+/* style for the deals table */
 .DEALS{
-border: 3px solid;
+border: 3px solid #D9A441;
 margin: 16px auto;
 border-spacing:0;
+color: white;
 }
+
+/* style for the rows in the deals table */
 .DEALS td {
-border: 1px solid black;
+border: 1px solid #D9A441;
 padding: 12px;
 }
+
+/* style for the body of the page */
 body{
 font-family: Arial, sans-serif;
-background: white;
+background: #F4F1F8;
+color: #14283F;
 margin:0;
 padding: 24px;
 }
+
+/* style for the main of the page */
 main{
 margin: 40px;
-background: #E8EDF2;
+background: #14283F;
 }
+
+/* style for class called IMGS */
 .IMGS{
 display:flex;
 align-items:center;
@@ -56,37 +89,82 @@ justify-content:center;
 gap:25px;
 }
 
+/* style for images inside IMGS */
 .IMGS img{
 width:200px;
 height:250px;
 object-fit:cover;
 }
+
 </style>
 </head>
+
 <body>
 <main>
+
+<!-- Menu -->
 <table class="TAB" aria-label="TAB">
 <tr>
-<td><a href="DRIVENOW_MAIN.html">HOME</a></td> <td><a href="DRIVENOW_CARS.html">CARS</a></td> <td><a href="DRIVENOW_DEALS.html">DEALS</a></td><td><a href="DRIVENOW_FORM.html">YOUR DETAILS</a></td>
+<td><a href="DRIVENOW_MAIN.html">HOME</a></td>
+<td><a href="DRIVENOW_CARS.html">CARS</a></td>
+<td><a href="DRIVENOW_DEALS.html">DEALS</a></td>
+<td><a href="DRIVENOW_FORM.html">YOUR DETAILS</a></td>
 </tr>
 </table>
+
+<!-- Heading -->
 <h1> CAR DEALS </h1>
-<h2> Explore our range of car rental deals and see which offers you are eligible for. Drive Now offers a variety of age-based discounts, giving customers different opportunities to save when renting a vehicle. Each offer is designed with different drivers in mind, helping make our rental services accessible to a wider range of customers. Every deal comes with its own requirements and benefits, so it is worth taking the time to look through the available options. You may find a discount that makes your chosen vehicle even more affordable. Browse through the offers, check the age requirements and see which deal you can apply to your booking.
+
+<!-- Description of the deals -->
+<h2>
+Explore our range of car rental deals and see which offers you are eligible for. Drive Now offers a variety of age-based discounts, giving customers different opportunities to save when renting a vehicle. Each offer is designed with different drivers in mind, helping make our rental services accessible to a wider range of customers. Every deal comes with its own requirements and benefits, so it is worth taking the time to look through the available options. You may find a discount that makes your chosen vehicle even more affordable. Browse through the offers, check the age requirements and see which deal you can apply to your booking.
 </h2>
+
+<!-- Images and deals table -->
 <div class="IMGS">
 
 <img src="deal1.png" alt="Car rental deal">
+
+<!-- Deals table -->
 <table class="DEALS" aria-label="DEALS">
-<tr><td><b>DEAL</b></td><td><b>DISCOUNT</b></td></tr>
-<tr><td>10 years driving experience</td><td>5% off</td></tr>
-<tr><td>Regular customer</td><td>10% off</td></tr>
-<tr><td>First time with DRIVE NOW</td><td>Free Pickup</td></tr>
-<tr><td>Over age 30</td><td>5% off</td></tr>
-<tr><td>Family booking</td><td>Free child seat</td></tr>
-<tr><td>14+ Days Renting</td><td>15% off</td></tr>
+<tr>
+<td><b>DEAL</b></td>
+<td><b>DISCOUNT</b></td>
+</tr>
+
+<tr>
+<td>10 years driving experience</td>
+<td>5% off</td>
+</tr>
+
+<tr>
+<td>Regular customer</td>
+<td>10% off</td>
+</tr>
+
+<tr>
+<td>First time with DRIVE NOW</td>
+<td>Free Pickup</td>
+</tr>
+
+<tr>
+<td>Over age 30</td>
+<td>5% off</td>
+</tr>
+
+<tr>
+<td>Family booking</td>
+<td>Free child seat</td>
+</tr>
+
+<tr>
+<td>14+ Days Renting</td>
+<td>15% off</td>
+</tr>
 </table>
 
-<img src="deal2.png" alt="ERROR">
+<img src="deal2.png" alt="Car rental deal">
+
 </div>
 
 </main>
