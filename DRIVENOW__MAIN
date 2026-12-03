@@ -4,20 +4,24 @@
 <meta charset="utf-8">
 <title> Drive Now (HOME) </title>
 <style>
+/* Style for the table */
 table{
 margin:0 auto 16px auto;
 border-spacing: 30px 0;
 border: 2px solid #D9A441;
 }
+/* Style for the row in the table */
 td{
 width: 30px;
 height: 48px;
 background: transparent;
 }
+/* style for the hyperlink */
 a{
 color: white;
 text-decoration: none;
 }
+/* style for the body of the page */
 body {
 font-family: Arial,sans-serif;
 margin: 0;
@@ -25,31 +29,38 @@ padding: 24px;
 background-color: #F4F1F8;
 color: #14283F;
 }
+/* style for the main of the page*/
 main{
 margin: 0 auto;
 background-color: #14283F;
 }
+/* style for headings (1 and 2) */
 h1,h2 {
 text-align: center;
 padding:15px;
 margin: 20px auto;
 }
+/* Colour for heading 1 */
 h1{
 color: #D9A441;
 }
+/* Colour and position with border for heading 2 */
 h2{
 width:75%;
 color: white;
 border: 2px solid #D9A441;
 }
+/* style for heading 3 */
 h3{
 text-align: center;
 color:white;
 }
+/* style for class called list */
 .list{
 display: flex;
 justify-content: space-around;
 }
+/* style for unordered and ordered list */
 ul,ol{
 display:inline-block;
 vertical-align: top;
@@ -59,11 +70,13 @@ border: 5px solid #D9A441;
 text-align: left;
 color: white;
 }
+/* style for class called imgs */
 .imgs{
 display: flex;
 justify-content:center;
 gap:20px;
 }
+/* style for imagines*/
 img{
 max-width:300px;
 max-height:250px;
@@ -72,17 +85,21 @@ max-height:250px;
 </head>
 <body>
 <main>
+<!-- Menu -->
 <table aria-label="TAB">
 <tr>
+<!-- links -->
 <td><a href="DRIVENOW_MAIN.html">HOME</a></td> <td><a href="DRIVENOW_CARS.html">CARS</a></td> <td><a href="DRIVENOW_DEALS.html">DEALS</a></td><td><a href="DRIVENOW_FORM.html">YOUR DETAILS</a></td>
 </tr>
 </table>
+<!-- Paragraphs -->
 <h1>Welcome To Drive Now! </h1>
 <h2> Drive Now is a car rental company specialising in renting your dream car for a day, days, weeks, even MONTHS!   </h2>
 <h1>About Us</h1>
 <h2>Drive Now offers a wide selection of cars, allowing customers to choose a vehicle that best suits their needs and the journey they plan. Whether it is a short trip, a family holiday, or a longer adventure, customers can explore a range of vehicles and find one that meets their requirements.
 The selection includes a variety of well-known car brands, each offering different models, sizes and features. Customers can choose between smaller cars for everyday journeys or larger vehicles that provide additional space and comfort for longer trips. This variety ensures that there is a suitable option for different preferences and budgets.
 By offering a range of vehicles, Drive Now aims to make the car rental experience simple and convenient, allowing every customer to find the right car for their journey.</h2>
+<!-- lists -->
 <div class="list">
 <div>
 <h3>BRANDS</h3>
@@ -104,6 +121,7 @@ By offering a range of vehicles, Drive Now aims to make the car rental experienc
 </div>
 </div>
 <h2> So don't wait and begin your journey with us <a href="DRIVENOW_FORM.html">CLICK here to start</a> </h2>
+<!-- imagines -->
 <div class="imgs">
 <img src="car1.png" alt="ERROR">
 <img src="car2.png" alt="ERROR">
