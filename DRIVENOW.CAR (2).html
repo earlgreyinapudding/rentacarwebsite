@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Drive Now (Car Selection)</title>
+<style>
+  h1
+{
+color: #D9A441;
+}
+body
+{
+font-family: Arial,sans-serif;
+margin: 0;
+padding: 24px;
+background-color: #14283F;
+}
+main
+{
+margin: 0 auto;
+background-color: #14283F;
+}
+table{
+margin:0 auto 30px auto;
+border-spacing: 40px 0;
+border: 2px solid #D9A441;
+padding: 15px;
+}
+a{
+color: white;
+text-decoration: none;
+}
+h3,h4
+{
+color: #D9A441;
+}
+label
+{
+color: #D9A441;
+font-size:25px;
+}
+iframe
+{
+width:600px;
+height:200px;
+display:block;
+margin:auto;
+}
+</style>
+</head>
+<body>
+<main>
+<table aria-label="TAB">
+<tr>
+<td><a href="DRIVENOW_MAIN.html">HOME</a></td> <td><a href="DRIVENOW_CARS.html">CARS</a></td> <td><a href="DRIVENOW_DEALS.html">DEALS</a></td><td><a href="DRIVENOW_FORM.html">YOUR DETAILS</a></td>
+</tr>
+</table>
+<h1>Here are some of our options for you to choose from:</h1><br />
+<iframe src="marquee.html"></iframe>
+<form action="connect.php" method="POST">
+<label for="car_select">Select Your Car:</label><br />
+<select name="carID" id="car_select">
+<option value="1" data-price="65">BMW M3</option>
+<option value="2" data-price="50">Audi RS6 </option>
+<option value="3" data-price="45">Mercedes C63</option>
+<option value="4" data-price="35">Renault Clio</option>
+<option value="5" data-price="45'>Grey Volkswagen Golf VII</option>
+<option value="6" data-price="75">Silver Skoda Kodiaq</option>
+</select>
+<h3>Model: <span name="Model">BMW M3</span></p>
+<h4>Price:€<span name="price" id="price">65</span></p>
+<input type="submit" value="Submit" onsubmit="return priceCalc()"
+</form>
+<script>
+function priceCalc()
+{
+let car= document.getElementById("car_select").value;
+let price=car.options[car.selectedIndex].dataset.price;
+document.getElementById("price").innerHTML=price; 
+let name = car.options[car.selectedIndex].innerHTML;
+}
+</script>
+</body>
+</html>
